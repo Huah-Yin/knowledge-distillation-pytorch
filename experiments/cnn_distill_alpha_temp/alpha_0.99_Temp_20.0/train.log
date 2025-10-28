@@ -1,0 +1,6 @@
+2025-10-20 01:40:14,415:INFO: Loading the datasets...
+2025-10-20 01:40:16,781:INFO: - done.
+2025-10-20 01:40:18,409:INFO: Experiment - model version: cnn_distill
+2025-10-20 01:40:18,409:INFO: Starting training for 30 epoch(s)
+2025-10-20 01:40:18,409:INFO: First, loading the teacher model and computing its outputs...
+2025-10-20 01:40:18,410:INFO: Epoch 1/30

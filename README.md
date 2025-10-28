@@ -1,10 +1,13 @@
 # knowledge-distillation-pytorch
 * Exploring knowledge distillation of DNNs for efficient hardware solutions
-* Author: Haitong Li
+* 原作者: Haitong Li
 * Framework: PyTorch
 * Dataset: CIFAR-10
-
-
+* 感谢 [zakura61](https://github.com/zakura61) 对此项目 requirements 的更新
+* 使得我成功复现蒸馏的结果，感谢 [XiaoKu](https://github.com/xiaoku0o0)的合作
+* 加入了两次蒸馏的结果图，方便记录结果 ，在 Train 部分下面
+* 模型图片来源于[此处](https://zhuanlan.zhihu.com/p/102038521)
+![](Images/5.png)
 ## Features
 * A framework for exploring "shallow" and "deep" knowledge distillation (KD) experiments
 * Hyperparameters defined by "params.json" universally (avoiding long argparser commands)
@@ -14,12 +17,12 @@
 
 
 ## Install
-* Clone the repo
+* Clone 这个仓库
   ```
-  git clone https://github.com/peterliht/knowledge-distillation-pytorch.git
+  git clone https://github.com/Huah-Yin/knowledge-distillation-pytorch.git
   ```
 
-* Install python==3.10.15 and create virtualenv
+* Install Python 3.10.15 and create virtualenv
   ```
   sudo apt install python3.10 python3.10-venv python3.10-dev
   python3.10 -m venv venv
@@ -56,12 +59,20 @@ Note: all the hyperparameters can be found and modified in 'params.json' under '
 ```
 python train.py --model_dir experiments/cnn_distill
 ```
+I7 -12700H cpu训练时间：3h 10min 9s  Nvidia RTX 3060 GPU训练时间： 6min 37s
 
+cpu:
+![](Images/1.png)
+gpu:
+![](Images/2.png)
+
+![](Images/3.png)
 -- Train a ResNet-18 model with knowledge distilled from a pre-trained ResNext-29 teacher
 ```
 python train.py --model_dir experiments/resnet18_distill/resnext_teacher
 ```
-
+gpu:
+![](Images/4.png)
 -- Hyperparameter search for a specified experiment ('parent_dir/params.json')
 ```
 python search_hyperparams.py --parent_dir experiments/cnn_distill_alpha_temp
@@ -103,7 +114,7 @@ Quick takeaways (more details to be added):
 
 ## References
 
-H. Li, "Exploring knowledge distillation of Deep neural nets for efficient hardware solutions," [CS230 Report](http://cs230.stanford.edu/files_winter_2018/projects/6940224.pdf), 2018
+(很重要的一篇 paper *)H. Li, "Exploring knowledge distillation of Deep neural nets for efficient hardware solutions," [CS230 Report](http://cs230.stanford.edu/files_winter_2018/projects/6940224.pdf), 2018
 
 Hinton, Geoffrey, Oriol Vinyals, and Jeff Dean. "Distilling the knowledge in a neural network." arXiv preprint arXiv:1503.02531 (2015).
 
@@ -112,3 +123,5 @@ Romero, A., Ballas, N., Kahou, S. E., Chassang, A., Gatta, C., & Bengio, Y. (201
 https://github.com/cs230-stanford/cs230-stanford.github.io
 
 https://github.com/bearpaw/pytorch-classification
+
+

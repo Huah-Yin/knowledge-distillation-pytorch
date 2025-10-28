@@ -14,7 +14,8 @@ import torch.optim as optim
 from torch.optim.lr_scheduler import StepLR
 from torch.autograd import Variable
 from tqdm import tqdm
-
+import datetime
+import time
 import utils
 import model.net as net
 import model.data_loader as data_loader
@@ -59,9 +60,10 @@ def train(model, optimizer, loss_fn, dataloader, metrics, params):
             # move to GPU if available
             if params.cuda:
                 train_batch, labels_batch = train_batch.cuda(), \
-                                            labels_batch.cuda()
+                    labels_batch.cuda()
             # convert to torch Variables
-            train_batch, labels_batch = Variable(train_batch), Variable(labels_batch)
+            train_batch, labels_batch = Variable(
+                train_batch), Variable(labels_batch)
 
             # compute model output and loss
             output_batch = model(train_batch)
@@ -81,7 +83,7 @@ def train(model, optimizer, loss_fn, dataloader, metrics, params):
                 labels_batch = labels_batch.data.cpu().numpy()
 
                 # compute all metrics on this batch
-                summary_batch = {metric:metrics[metric](output_batch, labels_batch)
+                summary_batch = {metric: metrics[metric](output_batch, labels_batch)
                                  for metric in metrics}
                 summary_batch['loss'] = loss.data[0]
                 summ.append(summary_batch)
@@ -93,8 +95,10 @@ def train(model, optimizer, loss_fn, dataloader, metrics, params):
             t.update()
 
     # compute mean of all metrics in summary
-    metrics_mean = {metric:np.mean([x[metric] for x in summ]) for metric in summ[0]}
-    metrics_string = " ; ".join("{}: {:05.3f}".format(k, v) for k, v in metrics_mean.items())
+    metrics_mean = {metric: np.mean([x[metric]
+                                    for x in summ]) for metric in summ[0]}
+    metrics_string = " ; ".join("{}: {:05.3f}".format(k, v)
+                                for k, v in metrics_mean.items())
     logging.info("- Train metrics: " + metrics_string)
 
 
@@ -110,7 +114,8 @@ def train_and_evaluate(model, train_dataloader, val_dataloader, optimizer,
     """
     # reload weights from restore_file if specified
     if restore_file is not None:
-        restore_path = os.path.join(args.model_dir, args.restore_file + '.pth.tar')
+        restore_path = os.path.join(
+            args.model_dir, args.restore_file + '.pth.tar')
         logging.info("Restoring parameters from {}".format(restore_path))
         utils.load_checkpoint(restore_path, model, optimizer)
 
@@ -124,9 +129,9 @@ def train_and_evaluate(model, train_dataloader, val_dataloader, optimizer,
         scheduler = StepLR(optimizer, step_size=100, gamma=0.2)
 
     for epoch in range(params.num_epochs):
-     
+
         scheduler.step()
-     
+
         # Run one epoch
         logging.info("Epoch {}/{}".format(epoch + 1, params.num_epochs))
 
@@ -134,17 +139,17 @@ def train_and_evaluate(model, train_dataloader, val_dataloader, optimizer,
         train(model, optimizer, loss_fn, train_dataloader, metrics, params)
 
         # Evaluate for one epoch on validation set
-        val_metrics = evaluate(model, loss_fn, val_dataloader, metrics, params)        
+        val_metrics = evaluate(model, loss_fn, val_dataloader, metrics, params)
 
         val_acc = val_metrics['accuracy']
-        is_best = val_acc>=best_val_acc
+        is_best = val_acc >= best_val_acc
 
         # Save weights
         utils.save_checkpoint({'epoch': epoch + 1,
                                'state_dict': model.state_dict(),
-                               'optim_dict' : optimizer.state_dict()},
-                               is_best=is_best,
-                               checkpoint=model_dir)
+                               'optim_dict': optimizer.state_dict()},
+                              is_best=is_best,
+                              checkpoint=model_dir)
 
         # If best_eval, best_save_path
         if is_best:
@@ -152,11 +157,13 @@ def train_and_evaluate(model, train_dataloader, val_dataloader, optimizer,
             best_val_acc = val_acc
 
             # Save best val metrics in a json file in the model directory
-            best_json_path = os.path.join(model_dir, "metrics_val_best_weights.json")
+            best_json_path = os.path.join(
+                model_dir, "metrics_val_best_weights.json")
             utils.save_dict_to_json(val_metrics, best_json_path)
 
         # Save latest val metrics in a json file in the model directory
-        last_json_path = os.path.join(model_dir, "metrics_val_last_weights.json")
+        last_json_path = os.path.join(
+            model_dir, "metrics_val_last_weights.json")
         utils.save_dict_to_json(val_metrics, last_json_path)
 
 
@@ -187,9 +194,10 @@ def train_kd(model, teacher_model, optimizer, loss_fn_kd, dataloader, metrics, p
             # move to GPU if available
             if params.cuda:
                 train_batch, labels_batch = train_batch.cuda(), \
-                                            labels_batch.cuda()
+                    labels_batch.cuda()
             # convert to torch Variables
-            train_batch, labels_batch = Variable(train_batch), Variable(labels_batch)
+            train_batch, labels_batch = Variable(
+                train_batch), Variable(labels_batch)
 
             # compute model output, fetch teacher output, and compute KD loss
             output_batch = model(train_batch)
@@ -201,7 +209,8 @@ def train_kd(model, teacher_model, optimizer, loss_fn_kd, dataloader, metrics, p
             if params.cuda:
                 output_teacher_batch = output_teacher_batch.cuda()
 
-            loss = loss_fn_kd(output_batch, labels_batch, output_teacher_batch, params)
+            loss = loss_fn_kd(output_batch, labels_batch,
+                              output_teacher_batch, params)
 
             # clear previous gradients, compute gradients of all variables wrt loss
             optimizer.zero_grad()
@@ -217,7 +226,7 @@ def train_kd(model, teacher_model, optimizer, loss_fn_kd, dataloader, metrics, p
                 labels_batch = labels_batch.detach().cpu().numpy()
 
                 # compute all metrics on this batch
-                summary_batch = {metric:metrics[metric](output_batch, labels_batch)
+                summary_batch = {metric: metrics[metric](output_batch, labels_batch)
                                  for metric in metrics}
                 summary_batch['loss'] = loss.item()
                 summ.append(summary_batch)
@@ -229,13 +238,15 @@ def train_kd(model, teacher_model, optimizer, loss_fn_kd, dataloader, metrics, p
             t.update()
 
     # compute mean of all metrics in summary
-    metrics_mean = {metric:np.mean([x[metric] for x in summ]) for metric in summ[0]}
-    metrics_string = " ; ".join("{}: {:05.3f}".format(k, v) for k, v in metrics_mean.items())
+    metrics_mean = {metric: np.mean([x[metric]
+                                    for x in summ]) for metric in summ[0]}
+    metrics_string = " ; ".join("{}: {:05.3f}".format(k, v)
+                                for k, v in metrics_mean.items())
     logging.info("- Train metrics: " + metrics_string)
 
 
 def train_and_evaluate_kd(model, teacher_model, train_dataloader, val_dataloader, optimizer,
-                       loss_fn_kd, metrics, params, model_dir, restore_file=None):
+                          loss_fn_kd, metrics, params, model_dir, restore_file=None):
     """Train the model and evaluate every epoch.
 
     Args:
@@ -246,12 +257,13 @@ def train_and_evaluate_kd(model, teacher_model, train_dataloader, val_dataloader
     """
     # reload weights from restore_file if specified
     if restore_file is not None:
-        restore_path = os.path.join(args.model_dir, args.restore_file + '.pth.tar')
+        restore_path = os.path.join(
+            args.model_dir, args.restore_file + '.pth.tar')
         logging.info("Restoring parameters from {}".format(restore_path))
         utils.load_checkpoint(restore_path, model, optimizer)
 
     best_val_acc = 0.0
-    
+
     # Tensorboard logger setup
     # board_logger = utils.Board_Logger(os.path.join(model_dir, 'board_logs'))
 
@@ -259,8 +271,8 @@ def train_and_evaluate_kd(model, teacher_model, train_dataloader, val_dataloader
     if params.model_version == "resnet18_distill":
         scheduler = StepLR(optimizer, step_size=150, gamma=0.1)
     # for cnn models, num_epoch is always < 100, so it's intentionally not using scheduler here
-    elif params.model_version == "cnn_distill": 
-        scheduler = StepLR(optimizer, step_size=100, gamma=0.2) 
+    elif params.model_version == "cnn_distill":
+        scheduler = StepLR(optimizer, step_size=100, gamma=0.2)
 
     for epoch in range(params.num_epochs):
 
@@ -277,14 +289,14 @@ def train_and_evaluate_kd(model, teacher_model, train_dataloader, val_dataloader
         val_metrics = evaluate_kd(model, val_dataloader, metrics, params)
 
         val_acc = val_metrics['accuracy']
-        is_best = val_acc>=best_val_acc
+        is_best = val_acc >= best_val_acc
 
         # Save weights
         utils.save_checkpoint({'epoch': epoch + 1,
                                'state_dict': model.state_dict(),
-                               'optim_dict' : optimizer.state_dict()},
-                               is_best=is_best,
-                               checkpoint=model_dir)
+                               'optim_dict': optimizer.state_dict()},
+                              is_best=is_best,
+                              checkpoint=model_dir)
 
         # If best_eval, best_save_path
         if is_best:
@@ -292,13 +304,14 @@ def train_and_evaluate_kd(model, teacher_model, train_dataloader, val_dataloader
             best_val_acc = val_acc
 
             # Save best val metrics in a json file in the model directory
-            best_json_path = os.path.join(model_dir, "metrics_val_best_weights.json")
+            best_json_path = os.path.join(
+                model_dir, "metrics_val_best_weights.json")
             utils.save_dict_to_json(val_metrics, best_json_path)
 
         # Save latest val metrics in a json file in the model directory
-        last_json_path = os.path.join(model_dir, "metrics_val_last_weights.json")
+        last_json_path = os.path.join(
+            model_dir, "metrics_val_last_weights.json")
         utils.save_dict_to_json(val_metrics, last_json_path)
-
 
         # #============ TensorBoard logging: uncomment below to turn in on ============#
         # # (1) Log the scalar values
@@ -317,11 +330,13 @@ def train_and_evaluate_kd(model, teacher_model, train_dataloader, val_dataloader
 
 
 if __name__ == '__main__':
-
+    start_time = time.time()
+    print(f"训练开始于: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     # Load the parameters from json file
     args = parser.parse_args()
     json_path = os.path.join(args.model_dir, 'params.json')
-    assert os.path.isfile(json_path), "No json configuration file found at {}".format(json_path)
+    assert os.path.isfile(
+        json_path), "No json configuration file found at {}".format(json_path)
     params = utils.Params(json_path)
 
     # use GPU if available
@@ -330,7 +345,8 @@ if __name__ == '__main__':
     # Set the random seed for reproducible experiments
     random.seed(230)
     torch.manual_seed(230)
-    if params.cuda: torch.cuda.manual_seed(230)
+    if params.cuda:
+        torch.cuda.manual_seed(230)
 
     # Set the logger
     utils.set_logger(os.path.join(args.model_dir, 'train.log'))
@@ -343,7 +359,7 @@ if __name__ == '__main__':
         train_dl = data_loader.fetch_subset_dataloader('train', params)
     else:
         train_dl = data_loader.fetch_dataloader('train', params)
-    
+
     dev_dl = data_loader.fetch_dataloader('dev', params)
 
     logging.info("- done.")
@@ -361,7 +377,7 @@ if __name__ == '__main__':
             # fetch loss function and metrics definition in model files
             loss_fn_kd = net.loss_fn_kd
             metrics = net.metrics
-        
+
         elif params.model_version == 'resnet18_distill':
             model = resnet.ResNet18().cuda() if params.cuda else resnet.ResNet18()
             optimizer = optim.SGD(model.parameters(), lr=params.learning_rate,
@@ -393,7 +409,8 @@ if __name__ == '__main__':
             teacher_model = nn.DataParallel(teacher_model).cuda()
 
         elif params.teacher == "resnext29":
-            teacher_model = resnext.CifarResNeXt(cardinality=8, depth=29, num_classes=10)
+            teacher_model = resnext.CifarResNeXt(
+                cardinality=8, depth=29, num_classes=10)
             teacher_checkpoint = 'experiments/base_resnext29/best.pth.tar'
             teacher_model = nn.DataParallel(teacher_model).cuda()
 
@@ -405,9 +422,12 @@ if __name__ == '__main__':
         utils.load_checkpoint(teacher_checkpoint, teacher_model)
 
         # Train the model with KD
-        logging.info("Experiment - model version: {}".format(params.model_version))
-        logging.info("Starting training for {} epoch(s)".format(params.num_epochs))
-        logging.info("First, loading the teacher model and computing its outputs...")
+        logging.info(
+            "Experiment - model version: {}".format(params.model_version))
+        logging.info(
+            "Starting training for {} epoch(s)".format(params.num_epochs))
+        logging.info(
+            "First, loading the teacher model and computing its outputs...")
         train_and_evaluate_kd(model, teacher_model, train_dl, dev_dl, optimizer, loss_fn_kd,
                               metrics, params, args.model_dir, args.restore_file)
 
@@ -438,6 +458,21 @@ if __name__ == '__main__':
         #     metrics = wrn.metrics
 
         # Train the model
-        logging.info("Starting training for {} epoch(s)".format(params.num_epochs))
+        logging.info(
+            "Starting training for {} epoch(s)".format(params.num_epochs))
         train_and_evaluate(model, train_dl, dev_dl, optimizer, loss_fn, metrics, params,
                            args.model_dir, args.restore_file)
+    end_time = time.time()
+    total_duration = end_time - start_time  # 总耗时（秒）
+
+    # 将秒数转换为更易读的时:分:秒格式
+    total_duration_formatted = str(
+        datetime.timedelta(seconds=int(total_duration)))
+
+    print("\n-------------------------------------------")
+    print("训练已全部完成！")
+    print(f"总耗时 (Total Training Time): {total_duration_formatted} (时:分:秒)")
+    print(f"总耗时 (秒): {total_duration:.2f} seconds")
+    print(
+        f"训练结束于: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+    print("-------------------------------------------")

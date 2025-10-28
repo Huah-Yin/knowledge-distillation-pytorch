@@ -530,3 +530,571 @@
 2018-03-13 19:05:35,415:INFO: - Train metrics: accuracy: 0.994 ; loss: 1.436
 2018-03-13 19:05:45,808:INFO: - Eval metrics : accuracy: 0.945 ; loss: 0.000
 2018-03-13 19:05:46,187:INFO: Epoch 167/175
+2025-10-20 01:39:30,543:INFO: Loading the datasets...
+2025-10-20 01:39:32,774:INFO: - done.
+2025-10-20 01:39:34,693:INFO: Experiment - model version: resnet18_distill
+2025-10-20 01:39:34,693:INFO: Starting training for 175 epoch(s)
+2025-10-20 01:39:34,693:INFO: First, loading the teacher model and computing its outputs...
+2025-10-20 01:39:34,694:INFO: Epoch 1/175
+2025-10-20 02:05:46,875:INFO: Loading the datasets...
+2025-10-20 02:05:49,234:INFO: - done.
+2025-10-20 02:05:51,802:INFO: Experiment - model version: resnet18_distill
+2025-10-20 02:05:51,803:INFO: Starting training for 175 epoch(s)
+2025-10-20 02:05:51,803:INFO: First, loading the teacher model and computing its outputs...
+2025-10-20 02:05:51,803:INFO: Epoch 1/175
+2025-10-20 02:39:51,472:INFO: Loading the datasets...
+2025-10-20 02:39:54,489:INFO: - done.
+2025-10-20 02:39:57,380:INFO: Experiment - model version: resnet18_distill
+2025-10-20 02:39:57,381:INFO: Starting training for 175 epoch(s)
+2025-10-20 02:39:57,381:INFO: First, loading the teacher model and computing its outputs...
+2025-10-20 02:39:57,381:INFO: Epoch 1/175
+2025-10-20 02:40:39,995:INFO: Loading the datasets...
+2025-10-20 02:40:44,977:INFO: - done.
+2025-10-20 02:40:49,647:INFO: Experiment - model version: resnet18_distill
+2025-10-20 02:40:49,647:INFO: Starting training for 175 epoch(s)
+2025-10-20 02:40:49,648:INFO: First, loading the teacher model and computing its outputs...
+2025-10-20 02:40:49,649:INFO: Epoch 1/175
+2025-10-20 02:43:07,515:INFO: - Train metrics: accuracy: 0.393 ; loss: 1.074
+2025-10-20 02:43:09,799:INFO: - Eval metrics : accuracy: 0.539 ; loss: 0.000
+2025-10-20 02:43:09,999:INFO: - Found new best accuracy
+2025-10-20 02:43:10,002:INFO: Epoch 2/175
+2025-10-20 02:45:13,596:INFO: - Train metrics: accuracy: 0.607 ; loss: 0.710
+2025-10-20 02:45:15,766:INFO: - Eval metrics : accuracy: 0.617 ; loss: 0.000
+2025-10-20 02:45:16,025:INFO: - Found new best accuracy
+2025-10-20 02:45:16,026:INFO: Epoch 3/175
+2025-10-20 02:47:16,795:INFO: - Train metrics: accuracy: 0.688 ; loss: 0.546
+2025-10-20 02:47:19,010:INFO: - Eval metrics : accuracy: 0.705 ; loss: 0.000
+2025-10-20 02:47:19,262:INFO: - Found new best accuracy
+2025-10-20 02:47:19,262:INFO: Epoch 4/175
+2025-10-20 02:49:21,079:INFO: - Train metrics: accuracy: 0.775 ; loss: 0.407
+2025-10-20 02:49:23,344:INFO: - Eval metrics : accuracy: 0.739 ; loss: 0.000
+2025-10-20 02:49:23,611:INFO: - Found new best accuracy
+2025-10-20 02:49:23,612:INFO: Epoch 5/175
+2025-10-20 02:51:25,716:INFO: - Train metrics: accuracy: 0.850 ; loss: 0.301
+2025-10-20 02:51:27,925:INFO: - Eval metrics : accuracy: 0.817 ; loss: 0.000
+2025-10-20 02:51:28,169:INFO: - Found new best accuracy
+2025-10-20 02:51:28,170:INFO: Epoch 6/175
+2025-10-20 02:53:30,457:INFO: - Train metrics: accuracy: 0.852 ; loss: 0.290
+2025-10-20 02:53:32,650:INFO: - Eval metrics : accuracy: 0.768 ; loss: 0.000
+2025-10-20 02:53:32,824:INFO: Epoch 7/175
+2025-10-20 02:55:35,258:INFO: - Train metrics: accuracy: 0.838 ; loss: 0.270
+2025-10-20 02:55:37,438:INFO: - Eval metrics : accuracy: 0.815 ; loss: 0.000
+2025-10-20 02:55:37,618:INFO: Epoch 8/175
+2025-10-20 02:57:40,278:INFO: - Train metrics: accuracy: 0.861 ; loss: 0.273
+2025-10-20 02:57:42,478:INFO: - Eval metrics : accuracy: 0.523 ; loss: 0.000
+2025-10-20 02:57:42,651:INFO: Epoch 9/175
+2025-10-20 02:59:45,139:INFO: - Train metrics: accuracy: 0.867 ; loss: 0.264
+2025-10-20 02:59:47,361:INFO: - Eval metrics : accuracy: 0.789 ; loss: 0.000
+2025-10-20 02:59:47,537:INFO: Epoch 10/175
+2025-10-20 03:01:49,807:INFO: - Train metrics: accuracy: 0.848 ; loss: 0.256
+2025-10-20 03:01:52,326:INFO: - Eval metrics : accuracy: 0.835 ; loss: 0.000
+2025-10-20 03:01:52,599:INFO: - Found new best accuracy
+2025-10-20 03:01:52,599:INFO: Epoch 11/175
+2025-10-20 03:03:54,622:INFO: - Train metrics: accuracy: 0.859 ; loss: 0.244
+2025-10-20 03:03:56,829:INFO: - Eval metrics : accuracy: 0.786 ; loss: 0.000
+2025-10-20 03:03:57,001:INFO: Epoch 12/175
+2025-10-20 03:05:59,120:INFO: - Train metrics: accuracy: 0.873 ; loss: 0.220
+2025-10-20 03:06:01,335:INFO: - Eval metrics : accuracy: 0.784 ; loss: 0.000
+2025-10-20 03:06:01,498:INFO: Epoch 13/175
+2025-10-20 03:08:04,630:INFO: - Train metrics: accuracy: 0.869 ; loss: 0.229
+2025-10-20 03:08:05,993:INFO: - Eval metrics : accuracy: 0.844 ; loss: 0.000
+2025-10-20 03:08:06,244:INFO: - Found new best accuracy
+2025-10-20 03:08:06,245:INFO: Epoch 14/175
+2025-10-20 03:10:09,351:INFO: - Train metrics: accuracy: 0.863 ; loss: 0.253
+2025-10-20 03:10:10,676:INFO: - Eval metrics : accuracy: 0.807 ; loss: 0.000
+2025-10-20 03:10:10,852:INFO: Epoch 15/175
+2025-10-20 03:12:13,704:INFO: - Train metrics: accuracy: 0.902 ; loss: 0.174
+2025-10-20 03:12:15,950:INFO: - Eval metrics : accuracy: 0.865 ; loss: 0.000
+2025-10-20 03:12:16,240:INFO: - Found new best accuracy
+2025-10-20 03:12:16,241:INFO: Epoch 16/175
+2025-10-20 03:14:18,567:INFO: - Train metrics: accuracy: 0.879 ; loss: 0.222
+2025-10-20 03:14:20,746:INFO: - Eval metrics : accuracy: 0.746 ; loss: 0.000
+2025-10-20 03:14:20,914:INFO: Epoch 17/175
+2025-10-20 03:16:22,878:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.192
+2025-10-20 03:16:25,100:INFO: - Eval metrics : accuracy: 0.816 ; loss: 0.000
+2025-10-20 03:16:25,269:INFO: Epoch 18/175
+2025-10-20 03:18:27,047:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.211
+2025-10-20 03:18:29,238:INFO: - Eval metrics : accuracy: 0.836 ; loss: 0.000
+2025-10-20 03:18:29,407:INFO: Epoch 19/175
+2025-10-20 03:20:31,524:INFO: - Train metrics: accuracy: 0.910 ; loss: 0.165
+2025-10-20 03:20:33,779:INFO: - Eval metrics : accuracy: 0.832 ; loss: 0.000
+2025-10-20 03:20:33,957:INFO: Epoch 20/175
+2025-10-20 03:22:35,944:INFO: - Train metrics: accuracy: 0.885 ; loss: 0.217
+2025-10-20 03:22:38,161:INFO: - Eval metrics : accuracy: 0.791 ; loss: 0.000
+2025-10-20 03:22:38,324:INFO: Epoch 21/175
+2025-10-20 03:24:40,456:INFO: - Train metrics: accuracy: 0.895 ; loss: 0.184
+2025-10-20 03:24:42,693:INFO: - Eval metrics : accuracy: 0.844 ; loss: 0.000
+2025-10-20 03:24:42,873:INFO: Epoch 22/175
+2025-10-20 03:26:45,092:INFO: - Train metrics: accuracy: 0.896 ; loss: 0.188
+2025-10-20 03:26:47,293:INFO: - Eval metrics : accuracy: 0.836 ; loss: 0.000
+2025-10-20 03:26:47,462:INFO: Epoch 23/175
+2025-10-20 03:28:49,416:INFO: - Train metrics: accuracy: 0.889 ; loss: 0.205
+2025-10-20 03:28:51,609:INFO: - Eval metrics : accuracy: 0.834 ; loss: 0.000
+2025-10-20 03:28:51,778:INFO: Epoch 24/175
+2025-10-20 03:30:53,585:INFO: - Train metrics: accuracy: 0.885 ; loss: 0.200
+2025-10-20 03:30:55,785:INFO: - Eval metrics : accuracy: 0.851 ; loss: 0.000
+2025-10-20 03:30:55,955:INFO: Epoch 25/175
+2025-10-20 03:32:58,205:INFO: - Train metrics: accuracy: 0.916 ; loss: 0.165
+2025-10-20 03:33:00,405:INFO: - Eval metrics : accuracy: 0.830 ; loss: 0.000
+2025-10-20 03:33:00,574:INFO: Epoch 26/175
+2025-10-20 03:35:02,618:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.183
+2025-10-20 03:35:04,820:INFO: - Eval metrics : accuracy: 0.846 ; loss: 0.000
+2025-10-20 03:35:04,987:INFO: Epoch 27/175
+2025-10-20 03:37:06,840:INFO: - Train metrics: accuracy: 0.893 ; loss: 0.210
+2025-10-20 03:37:09,089:INFO: - Eval metrics : accuracy: 0.795 ; loss: 0.000
+2025-10-20 03:37:09,256:INFO: Epoch 28/175
+2025-10-20 03:39:11,260:INFO: - Train metrics: accuracy: 0.887 ; loss: 0.180
+2025-10-20 03:39:13,451:INFO: - Eval metrics : accuracy: 0.830 ; loss: 0.000
+2025-10-20 03:39:13,621:INFO: Epoch 29/175
+2025-10-20 03:41:15,758:INFO: - Train metrics: accuracy: 0.902 ; loss: 0.174
+2025-10-20 03:41:17,951:INFO: - Eval metrics : accuracy: 0.855 ; loss: 0.000
+2025-10-20 03:41:18,119:INFO: Epoch 30/175
+2025-10-20 03:43:21,178:INFO: - Train metrics: accuracy: 0.891 ; loss: 0.199
+2025-10-20 03:43:22,428:INFO: - Eval metrics : accuracy: 0.857 ; loss: 0.000
+2025-10-20 03:43:22,585:INFO: Epoch 31/175
+2025-10-20 03:45:25,305:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.198
+2025-10-20 03:45:27,514:INFO: - Eval metrics : accuracy: 0.845 ; loss: 0.000
+2025-10-20 03:45:27,678:INFO: Epoch 32/175
+2025-10-20 03:47:29,780:INFO: - Train metrics: accuracy: 0.887 ; loss: 0.191
+2025-10-20 03:47:31,978:INFO: - Eval metrics : accuracy: 0.776 ; loss: 0.000
+2025-10-20 03:47:32,149:INFO: Epoch 33/175
+2025-10-20 03:49:33,826:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.194
+2025-10-20 03:49:36,044:INFO: - Eval metrics : accuracy: 0.865 ; loss: 0.000
+2025-10-20 03:49:36,211:INFO: Epoch 34/175
+2025-10-20 03:51:38,017:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.169
+2025-10-20 03:51:40,211:INFO: - Eval metrics : accuracy: 0.822 ; loss: 0.000
+2025-10-20 03:51:40,365:INFO: Epoch 35/175
+2025-10-20 03:53:42,179:INFO: - Train metrics: accuracy: 0.881 ; loss: 0.193
+2025-10-20 03:53:44,390:INFO: - Eval metrics : accuracy: 0.847 ; loss: 0.000
+2025-10-20 03:53:44,553:INFO: Epoch 36/175
+2025-10-20 03:55:46,472:INFO: - Train metrics: accuracy: 0.912 ; loss: 0.163
+2025-10-20 03:55:48,687:INFO: - Eval metrics : accuracy: 0.871 ; loss: 0.000
+2025-10-20 03:55:48,930:INFO: - Found new best accuracy
+2025-10-20 03:55:48,930:INFO: Epoch 37/175
+2025-10-20 03:57:50,841:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.152
+2025-10-20 03:57:53,053:INFO: - Eval metrics : accuracy: 0.861 ; loss: 0.000
+2025-10-20 03:57:53,215:INFO: Epoch 38/175
+2025-10-20 03:59:55,224:INFO: - Train metrics: accuracy: 0.910 ; loss: 0.184
+2025-10-20 03:59:57,433:INFO: - Eval metrics : accuracy: 0.862 ; loss: 0.000
+2025-10-20 03:59:57,597:INFO: Epoch 39/175
+2025-10-20 04:01:59,523:INFO: - Train metrics: accuracy: 0.902 ; loss: 0.174
+2025-10-20 04:02:01,760:INFO: - Eval metrics : accuracy: 0.860 ; loss: 0.000
+2025-10-20 04:02:01,950:INFO: Epoch 40/175
+2025-10-20 04:04:03,898:INFO: - Train metrics: accuracy: 0.893 ; loss: 0.193
+2025-10-20 04:04:06,142:INFO: - Eval metrics : accuracy: 0.858 ; loss: 0.000
+2025-10-20 04:04:06,307:INFO: Epoch 41/175
+2025-10-20 04:06:08,145:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.157
+2025-10-20 04:06:10,375:INFO: - Eval metrics : accuracy: 0.870 ; loss: 0.000
+2025-10-20 04:06:10,539:INFO: Epoch 42/175
+2025-10-20 04:08:12,521:INFO: - Train metrics: accuracy: 0.893 ; loss: 0.208
+2025-10-20 04:08:14,751:INFO: - Eval metrics : accuracy: 0.836 ; loss: 0.000
+2025-10-20 04:08:14,948:INFO: Epoch 43/175
+2025-10-20 04:10:16,642:INFO: - Train metrics: accuracy: 0.916 ; loss: 0.166
+2025-10-20 04:10:18,834:INFO: - Eval metrics : accuracy: 0.864 ; loss: 0.000
+2025-10-20 04:10:19,010:INFO: Epoch 44/175
+2025-10-20 04:12:20,761:INFO: - Train metrics: accuracy: 0.893 ; loss: 0.180
+2025-10-20 04:12:22,986:INFO: - Eval metrics : accuracy: 0.864 ; loss: 0.000
+2025-10-20 04:12:23,149:INFO: Epoch 45/175
+2025-10-20 04:14:25,225:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.161
+2025-10-20 04:14:27,403:INFO: - Eval metrics : accuracy: 0.861 ; loss: 0.000
+2025-10-20 04:14:27,568:INFO: Epoch 46/175
+2025-10-20 04:16:29,286:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.179
+2025-10-20 04:16:31,498:INFO: - Eval metrics : accuracy: 0.870 ; loss: 0.000
+2025-10-20 04:16:31,668:INFO: Epoch 47/175
+2025-10-20 04:18:33,644:INFO: - Train metrics: accuracy: 0.922 ; loss: 0.145
+2025-10-20 04:18:35,854:INFO: - Eval metrics : accuracy: 0.828 ; loss: 0.000
+2025-10-20 04:18:36,013:INFO: Epoch 48/175
+2025-10-20 04:20:38,645:INFO: - Train metrics: accuracy: 0.895 ; loss: 0.179
+2025-10-20 04:20:39,965:INFO: - Eval metrics : accuracy: 0.859 ; loss: 0.000
+2025-10-20 04:20:40,141:INFO: Epoch 49/175
+2025-10-20 04:22:42,798:INFO: - Train metrics: accuracy: 0.908 ; loss: 0.179
+2025-10-20 04:22:45,024:INFO: - Eval metrics : accuracy: 0.861 ; loss: 0.000
+2025-10-20 04:22:45,193:INFO: Epoch 50/175
+2025-10-20 04:24:46,820:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.175
+2025-10-20 04:24:49,416:INFO: - Eval metrics : accuracy: 0.867 ; loss: 0.000
+2025-10-20 04:24:49,665:INFO: Epoch 51/175
+2025-10-20 04:26:51,394:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.184
+2025-10-20 04:26:53,615:INFO: - Eval metrics : accuracy: 0.858 ; loss: 0.000
+2025-10-20 04:26:53,785:INFO: Epoch 52/175
+2025-10-20 04:28:55,458:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.184
+2025-10-20 04:28:57,655:INFO: - Eval metrics : accuracy: 0.824 ; loss: 0.000
+2025-10-20 04:28:57,816:INFO: Epoch 53/175
+2025-10-20 04:30:59,688:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.176
+2025-10-20 04:31:01,893:INFO: - Eval metrics : accuracy: 0.841 ; loss: 0.000
+2025-10-20 04:31:02,065:INFO: Epoch 54/175
+2025-10-20 04:33:03,541:INFO: - Train metrics: accuracy: 0.893 ; loss: 0.199
+2025-10-20 04:33:05,764:INFO: - Eval metrics : accuracy: 0.888 ; loss: 0.000
+2025-10-20 04:33:06,039:INFO: - Found new best accuracy
+2025-10-20 04:33:06,041:INFO: Epoch 55/175
+2025-10-20 04:35:08,024:INFO: - Train metrics: accuracy: 0.924 ; loss: 0.156
+2025-10-20 04:35:10,318:INFO: - Eval metrics : accuracy: 0.832 ; loss: 0.000
+2025-10-20 04:35:10,479:INFO: Epoch 56/175
+2025-10-20 04:37:12,290:INFO: - Train metrics: accuracy: 0.912 ; loss: 0.164
+2025-10-20 04:37:14,471:INFO: - Eval metrics : accuracy: 0.870 ; loss: 0.000
+2025-10-20 04:37:14,639:INFO: Epoch 57/175
+2025-10-20 04:39:16,577:INFO: - Train metrics: accuracy: 0.900 ; loss: 0.163
+2025-10-20 04:39:18,770:INFO: - Eval metrics : accuracy: 0.856 ; loss: 0.000
+2025-10-20 04:39:18,926:INFO: Epoch 58/175
+2025-10-20 04:41:20,737:INFO: - Train metrics: accuracy: 0.902 ; loss: 0.158
+2025-10-20 04:41:22,931:INFO: - Eval metrics : accuracy: 0.870 ; loss: 0.000
+2025-10-20 04:41:23,109:INFO: Epoch 59/175
+2025-10-20 04:43:24,774:INFO: - Train metrics: accuracy: 0.916 ; loss: 0.174
+2025-10-20 04:43:26,958:INFO: - Eval metrics : accuracy: 0.729 ; loss: 0.000
+2025-10-20 04:43:27,117:INFO: Epoch 60/175
+2025-10-20 04:45:28,893:INFO: - Train metrics: accuracy: 0.908 ; loss: 0.163
+2025-10-20 04:45:31,097:INFO: - Eval metrics : accuracy: 0.863 ; loss: 0.000
+2025-10-20 04:45:31,264:INFO: Epoch 61/175
+2025-10-20 04:47:32,700:INFO: - Train metrics: accuracy: 0.900 ; loss: 0.194
+2025-10-20 04:47:34,893:INFO: - Eval metrics : accuracy: 0.859 ; loss: 0.000
+2025-10-20 04:47:35,055:INFO: Epoch 62/175
+2025-10-20 04:49:36,991:INFO: - Train metrics: accuracy: 0.922 ; loss: 0.146
+2025-10-20 04:49:39,189:INFO: - Eval metrics : accuracy: 0.874 ; loss: 0.000
+2025-10-20 04:49:39,365:INFO: Epoch 63/175
+2025-10-20 04:51:40,975:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.166
+2025-10-20 04:51:43,208:INFO: - Eval metrics : accuracy: 0.858 ; loss: 0.000
+2025-10-20 04:51:43,399:INFO: Epoch 64/175
+2025-10-20 04:53:45,264:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.171
+2025-10-20 04:53:47,471:INFO: - Eval metrics : accuracy: 0.863 ; loss: 0.000
+2025-10-20 04:53:47,637:INFO: Epoch 65/175
+2025-10-20 04:55:50,209:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.157
+2025-10-20 04:55:51,526:INFO: - Eval metrics : accuracy: 0.854 ; loss: 0.000
+2025-10-20 04:55:51,691:INFO: Epoch 66/175
+2025-10-20 04:57:54,445:INFO: - Train metrics: accuracy: 0.930 ; loss: 0.162
+2025-10-20 04:57:56,659:INFO: - Eval metrics : accuracy: 0.862 ; loss: 0.000
+2025-10-20 04:57:56,825:INFO: Epoch 67/175
+2025-10-20 04:59:58,451:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.166
+2025-10-20 05:00:00,697:INFO: - Eval metrics : accuracy: 0.830 ; loss: 0.000
+2025-10-20 05:00:00,876:INFO: Epoch 68/175
+2025-10-20 05:02:02,780:INFO: - Train metrics: accuracy: 0.924 ; loss: 0.152
+2025-10-20 05:02:04,974:INFO: - Eval metrics : accuracy: 0.851 ; loss: 0.000
+2025-10-20 05:02:05,134:INFO: Epoch 69/175
+2025-10-20 05:04:06,865:INFO: - Train metrics: accuracy: 0.896 ; loss: 0.178
+2025-10-20 05:04:09,104:INFO: - Eval metrics : accuracy: 0.805 ; loss: 0.000
+2025-10-20 05:04:09,272:INFO: Epoch 70/175
+2025-10-20 05:06:11,016:INFO: - Train metrics: accuracy: 0.908 ; loss: 0.168
+2025-10-20 05:06:13,213:INFO: - Eval metrics : accuracy: 0.869 ; loss: 0.000
+2025-10-20 05:06:13,380:INFO: Epoch 71/175
+2025-10-20 05:08:15,150:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.186
+2025-10-20 05:08:17,499:INFO: - Eval metrics : accuracy: 0.771 ; loss: 0.000
+2025-10-20 05:08:17,711:INFO: Epoch 72/175
+2025-10-20 05:10:19,577:INFO: - Train metrics: accuracy: 0.908 ; loss: 0.165
+2025-10-20 05:10:21,793:INFO: - Eval metrics : accuracy: 0.850 ; loss: 0.000
+2025-10-20 05:10:21,960:INFO: Epoch 73/175
+2025-10-20 05:12:23,460:INFO: - Train metrics: accuracy: 0.910 ; loss: 0.159
+2025-10-20 05:12:25,706:INFO: - Eval metrics : accuracy: 0.878 ; loss: 0.000
+2025-10-20 05:12:25,868:INFO: Epoch 74/175
+2025-10-20 05:14:27,442:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.169
+2025-10-20 05:14:29,670:INFO: - Eval metrics : accuracy: 0.844 ; loss: 0.000
+2025-10-20 05:14:29,828:INFO: Epoch 75/175
+2025-10-20 05:16:31,514:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.170
+2025-10-20 05:16:33,749:INFO: - Eval metrics : accuracy: 0.882 ; loss: 0.000
+2025-10-20 05:16:33,920:INFO: Epoch 76/175
+2025-10-20 05:18:35,380:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.168
+2025-10-20 05:18:37,566:INFO: - Eval metrics : accuracy: 0.848 ; loss: 0.000
+2025-10-20 05:18:37,729:INFO: Epoch 77/175
+2025-10-20 05:20:39,424:INFO: - Train metrics: accuracy: 0.922 ; loss: 0.149
+2025-10-20 05:20:41,644:INFO: - Eval metrics : accuracy: 0.846 ; loss: 0.000
+2025-10-20 05:20:41,808:INFO: Epoch 78/175
+2025-10-20 05:22:43,479:INFO: - Train metrics: accuracy: 0.922 ; loss: 0.159
+2025-10-20 05:22:45,724:INFO: - Eval metrics : accuracy: 0.838 ; loss: 0.000
+2025-10-20 05:22:45,901:INFO: Epoch 79/175
+2025-10-20 05:24:47,676:INFO: - Train metrics: accuracy: 0.920 ; loss: 0.177
+2025-10-20 05:24:49,913:INFO: - Eval metrics : accuracy: 0.851 ; loss: 0.000
+2025-10-20 05:24:50,096:INFO: Epoch 80/175
+2025-10-20 05:26:51,434:INFO: - Train metrics: accuracy: 0.920 ; loss: 0.168
+2025-10-20 05:26:53,633:INFO: - Eval metrics : accuracy: 0.874 ; loss: 0.000
+2025-10-20 05:26:53,797:INFO: Epoch 81/175
+2025-10-20 05:28:55,508:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.168
+2025-10-20 05:28:57,702:INFO: - Eval metrics : accuracy: 0.869 ; loss: 0.000
+2025-10-20 05:28:57,868:INFO: Epoch 82/175
+2025-10-20 05:30:59,442:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.156
+2025-10-20 05:31:01,671:INFO: - Eval metrics : accuracy: 0.872 ; loss: 0.000
+2025-10-20 05:31:01,837:INFO: Epoch 83/175
+2025-10-20 05:33:04,287:INFO: - Train metrics: accuracy: 0.922 ; loss: 0.148
+2025-10-20 05:33:05,537:INFO: - Eval metrics : accuracy: 0.812 ; loss: 0.000
+2025-10-20 05:33:05,696:INFO: Epoch 84/175
+2025-10-20 05:35:08,188:INFO: - Train metrics: accuracy: 0.887 ; loss: 0.206
+2025-10-20 05:35:10,434:INFO: - Eval metrics : accuracy: 0.832 ; loss: 0.000
+2025-10-20 05:35:10,598:INFO: Epoch 85/175
+2025-10-20 05:37:12,248:INFO: - Train metrics: accuracy: 0.887 ; loss: 0.174
+2025-10-20 05:37:14,438:INFO: - Eval metrics : accuracy: 0.846 ; loss: 0.000
+2025-10-20 05:37:14,607:INFO: Epoch 86/175
+2025-10-20 05:39:16,223:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.155
+2025-10-20 05:39:18,424:INFO: - Eval metrics : accuracy: 0.843 ; loss: 0.000
+2025-10-20 05:39:18,592:INFO: Epoch 87/175
+2025-10-20 05:41:20,159:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.177
+2025-10-20 05:41:22,357:INFO: - Eval metrics : accuracy: 0.875 ; loss: 0.000
+2025-10-20 05:41:22,523:INFO: Epoch 88/175
+2025-10-20 05:43:23,932:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.180
+2025-10-20 05:43:26,129:INFO: - Eval metrics : accuracy: 0.859 ; loss: 0.000
+2025-10-20 05:43:26,293:INFO: Epoch 89/175
+2025-10-20 05:45:27,977:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.159
+2025-10-20 05:45:30,199:INFO: - Eval metrics : accuracy: 0.850 ; loss: 0.000
+2025-10-20 05:45:30,366:INFO: Epoch 90/175
+2025-10-20 05:47:32,009:INFO: - Train metrics: accuracy: 0.893 ; loss: 0.180
+2025-10-20 05:47:34,223:INFO: - Eval metrics : accuracy: 0.879 ; loss: 0.000
+2025-10-20 05:47:34,398:INFO: Epoch 91/175
+2025-10-20 05:49:35,936:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.170
+2025-10-20 05:49:38,135:INFO: - Eval metrics : accuracy: 0.849 ; loss: 0.000
+2025-10-20 05:49:38,301:INFO: Epoch 92/175
+2025-10-20 05:51:40,049:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.181
+2025-10-20 05:51:42,240:INFO: - Eval metrics : accuracy: 0.830 ; loss: 0.000
+2025-10-20 05:51:42,412:INFO: Epoch 93/175
+2025-10-20 05:53:44,066:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.149
+2025-10-20 05:53:46,260:INFO: - Eval metrics : accuracy: 0.863 ; loss: 0.000
+2025-10-20 05:53:46,423:INFO: Epoch 94/175
+2025-10-20 05:55:47,722:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.171
+2025-10-20 05:55:49,970:INFO: - Eval metrics : accuracy: 0.847 ; loss: 0.000
+2025-10-20 05:55:50,144:INFO: Epoch 95/175
+2025-10-20 05:57:51,733:INFO: - Train metrics: accuracy: 0.887 ; loss: 0.193
+2025-10-20 05:57:53,934:INFO: - Eval metrics : accuracy: 0.834 ; loss: 0.000
+2025-10-20 05:57:54,100:INFO: Epoch 96/175
+2025-10-20 05:59:55,510:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.181
+2025-10-20 05:59:57,752:INFO: - Eval metrics : accuracy: 0.847 ; loss: 0.000
+2025-10-20 05:59:57,913:INFO: Epoch 97/175
+2025-10-20 06:01:59,447:INFO: - Train metrics: accuracy: 0.934 ; loss: 0.143
+2025-10-20 06:02:01,641:INFO: - Eval metrics : accuracy: 0.861 ; loss: 0.000
+2025-10-20 06:02:01,807:INFO: Epoch 98/175
+2025-10-20 06:04:03,470:INFO: - Train metrics: accuracy: 0.908 ; loss: 0.165
+2025-10-20 06:04:05,667:INFO: - Eval metrics : accuracy: 0.828 ; loss: 0.000
+2025-10-20 06:04:05,835:INFO: Epoch 99/175
+2025-10-20 06:06:07,552:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.156
+2025-10-20 06:06:09,881:INFO: - Eval metrics : accuracy: 0.885 ; loss: 0.000
+2025-10-20 06:06:10,101:INFO: Epoch 100/175
+2025-10-20 06:08:12,990:INFO: - Train metrics: accuracy: 0.891 ; loss: 0.190
+2025-10-20 06:08:14,689:INFO: - Eval metrics : accuracy: 0.863 ; loss: 0.000
+2025-10-20 06:08:14,909:INFO: Epoch 101/175
+2025-10-20 06:10:17,625:INFO: - Train metrics: accuracy: 0.910 ; loss: 0.157
+2025-10-20 06:10:18,933:INFO: - Eval metrics : accuracy: 0.884 ; loss: 0.000
+2025-10-20 06:10:19,149:INFO: Epoch 102/175
+2025-10-20 06:12:21,680:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.179
+2025-10-20 06:12:23,909:INFO: - Eval metrics : accuracy: 0.817 ; loss: 0.000
+2025-10-20 06:12:24,078:INFO: Epoch 103/175
+2025-10-20 06:14:25,537:INFO: - Train metrics: accuracy: 0.902 ; loss: 0.172
+2025-10-20 06:14:27,753:INFO: - Eval metrics : accuracy: 0.817 ; loss: 0.000
+2025-10-20 06:14:27,924:INFO: Epoch 104/175
+2025-10-20 06:16:29,530:INFO: - Train metrics: accuracy: 0.934 ; loss: 0.153
+2025-10-20 06:16:31,733:INFO: - Eval metrics : accuracy: 0.870 ; loss: 0.000
+2025-10-20 06:16:31,906:INFO: Epoch 105/175
+2025-10-20 06:18:33,513:INFO: - Train metrics: accuracy: 0.910 ; loss: 0.161
+2025-10-20 06:18:35,713:INFO: - Eval metrics : accuracy: 0.845 ; loss: 0.000
+2025-10-20 06:18:35,880:INFO: Epoch 106/175
+2025-10-20 06:20:37,491:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.153
+2025-10-20 06:20:39,729:INFO: - Eval metrics : accuracy: 0.861 ; loss: 0.000
+2025-10-20 06:20:39,909:INFO: Epoch 107/175
+2025-10-20 06:22:41,607:INFO: - Train metrics: accuracy: 0.924 ; loss: 0.150
+2025-10-20 06:22:43,846:INFO: - Eval metrics : accuracy: 0.856 ; loss: 0.000
+2025-10-20 06:22:44,017:INFO: Epoch 108/175
+2025-10-20 06:24:45,513:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.160
+2025-10-20 06:24:47,750:INFO: - Eval metrics : accuracy: 0.858 ; loss: 0.000
+2025-10-20 06:24:47,928:INFO: Epoch 109/175
+2025-10-20 06:26:49,433:INFO: - Train metrics: accuracy: 0.912 ; loss: 0.158
+2025-10-20 06:26:51,637:INFO: - Eval metrics : accuracy: 0.859 ; loss: 0.000
+2025-10-20 06:26:51,807:INFO: Epoch 110/175
+2025-10-20 06:28:53,338:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.163
+2025-10-20 06:28:55,546:INFO: - Eval metrics : accuracy: 0.860 ; loss: 0.000
+2025-10-20 06:28:55,713:INFO: Epoch 111/175
+2025-10-20 06:30:57,389:INFO: - Train metrics: accuracy: 0.922 ; loss: 0.156
+2025-10-20 06:30:59,601:INFO: - Eval metrics : accuracy: 0.874 ; loss: 0.000
+2025-10-20 06:30:59,772:INFO: Epoch 112/175
+2025-10-20 06:33:01,314:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.162
+2025-10-20 06:33:03,525:INFO: - Eval metrics : accuracy: 0.852 ; loss: 0.000
+2025-10-20 06:33:03,703:INFO: Epoch 113/175
+2025-10-20 06:35:05,083:INFO: - Train metrics: accuracy: 0.908 ; loss: 0.174
+2025-10-20 06:35:07,298:INFO: - Eval metrics : accuracy: 0.820 ; loss: 0.000
+2025-10-20 06:35:07,469:INFO: Epoch 114/175
+2025-10-20 06:37:09,057:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.174
+2025-10-20 06:37:11,286:INFO: - Eval metrics : accuracy: 0.852 ; loss: 0.000
+2025-10-20 06:37:11,474:INFO: Epoch 115/175
+2025-10-20 06:39:12,910:INFO: - Train metrics: accuracy: 0.916 ; loss: 0.153
+2025-10-20 06:39:15,109:INFO: - Eval metrics : accuracy: 0.867 ; loss: 0.000
+2025-10-20 06:39:15,269:INFO: Epoch 116/175
+2025-10-20 06:41:16,971:INFO: - Train metrics: accuracy: 0.926 ; loss: 0.155
+2025-10-20 06:41:19,165:INFO: - Eval metrics : accuracy: 0.828 ; loss: 0.000
+2025-10-20 06:41:19,334:INFO: Epoch 117/175
+2025-10-20 06:43:20,945:INFO: - Train metrics: accuracy: 0.924 ; loss: 0.141
+2025-10-20 06:43:23,127:INFO: - Eval metrics : accuracy: 0.815 ; loss: 0.000
+2025-10-20 06:43:23,289:INFO: Epoch 118/175
+2025-10-20 08:00:29,830:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.191
+2025-10-20 08:00:31,942:INFO: - Eval metrics : accuracy: 0.870 ; loss: 0.000
+2025-10-20 08:00:32,134:INFO: Epoch 119/175
+2025-10-20 08:20:03,129:INFO: - Train metrics: accuracy: 0.916 ; loss: 0.158
+2025-10-20 08:20:05,759:INFO: - Eval metrics : accuracy: 0.852 ; loss: 0.000
+2025-10-20 08:20:05,951:INFO: Epoch 120/175
+2025-10-20 08:21:54,686:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.184
+2025-10-20 08:39:45,023:INFO: - Eval metrics : accuracy: 0.875 ; loss: 0.000
+2025-10-20 08:39:45,149:INFO: Epoch 121/175
+2025-10-20 08:41:33,952:INFO: - Train metrics: accuracy: 0.900 ; loss: 0.173
+2025-10-20 08:41:35,916:INFO: - Eval metrics : accuracy: 0.872 ; loss: 0.000
+2025-10-20 08:41:36,072:INFO: Epoch 122/175
+2025-10-20 11:56:28,323:INFO: - Train metrics: accuracy: 0.922 ; loss: 0.148
+2025-10-20 11:56:31,223:INFO: - Eval metrics : accuracy: 0.834 ; loss: 0.000
+2025-10-20 11:56:31,487:INFO: Epoch 123/175
+2025-10-20 11:58:19,716:INFO: - Train metrics: accuracy: 0.881 ; loss: 0.194
+2025-10-20 11:58:21,537:INFO: - Eval metrics : accuracy: 0.868 ; loss: 0.000
+2025-10-20 11:58:21,644:INFO: Epoch 124/175
+2025-10-20 12:00:11,938:INFO: - Train metrics: accuracy: 0.922 ; loss: 0.167
+2025-10-20 12:00:13,888:INFO: - Eval metrics : accuracy: 0.817 ; loss: 0.000
+2025-10-20 12:00:13,995:INFO: Epoch 125/175
+2025-10-20 12:02:06,070:INFO: - Train metrics: accuracy: 0.943 ; loss: 0.130
+2025-10-20 12:02:08,080:INFO: - Eval metrics : accuracy: 0.850 ; loss: 0.000
+2025-10-20 12:02:08,196:INFO: Epoch 126/175
+2025-10-20 12:03:58,990:INFO: - Train metrics: accuracy: 0.912 ; loss: 0.167
+2025-10-20 12:04:00,918:INFO: - Eval metrics : accuracy: 0.823 ; loss: 0.000
+2025-10-20 12:04:01,037:INFO: Epoch 127/175
+2025-10-20 12:05:52,312:INFO: - Train metrics: accuracy: 0.900 ; loss: 0.165
+2025-10-20 12:05:54,284:INFO: - Eval metrics : accuracy: 0.866 ; loss: 0.000
+2025-10-20 12:05:54,405:INFO: Epoch 128/175
+2025-10-20 12:07:45,586:INFO: - Train metrics: accuracy: 0.910 ; loss: 0.153
+2025-10-20 12:07:47,485:INFO: - Eval metrics : accuracy: 0.890 ; loss: 0.000
+2025-10-20 12:07:47,646:INFO: - Found new best accuracy
+2025-10-20 12:07:47,646:INFO: Epoch 129/175
+2025-10-20 12:09:39,798:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.159
+2025-10-20 12:09:41,698:INFO: - Eval metrics : accuracy: 0.866 ; loss: 0.000
+2025-10-20 12:09:41,806:INFO: Epoch 130/175
+2025-10-20 12:11:33,973:INFO: - Train metrics: accuracy: 0.924 ; loss: 0.148
+2025-10-20 12:11:35,941:INFO: - Eval metrics : accuracy: 0.816 ; loss: 0.000
+2025-10-20 12:11:36,062:INFO: Epoch 131/175
+2025-10-20 12:13:28,873:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.174
+2025-10-20 12:13:30,792:INFO: - Eval metrics : accuracy: 0.863 ; loss: 0.000
+2025-10-20 12:13:30,901:INFO: Epoch 132/175
+2025-10-20 12:15:23,970:INFO: - Train metrics: accuracy: 0.928 ; loss: 0.142
+2025-10-20 12:15:25,850:INFO: - Eval metrics : accuracy: 0.852 ; loss: 0.000
+2025-10-20 12:15:25,955:INFO: Epoch 133/175
+2025-10-20 12:17:14,812:INFO: - Train metrics: accuracy: 0.918 ; loss: 0.147
+2025-10-20 12:17:16,701:INFO: - Eval metrics : accuracy: 0.854 ; loss: 0.000
+2025-10-20 12:17:16,810:INFO: Epoch 134/175
+2025-10-20 12:19:05,490:INFO: - Train metrics: accuracy: 0.936 ; loss: 0.140
+2025-10-20 12:19:07,355:INFO: - Eval metrics : accuracy: 0.853 ; loss: 0.000
+2025-10-20 12:19:07,465:INFO: Epoch 135/175
+2025-10-20 12:20:56,014:INFO: - Train metrics: accuracy: 0.916 ; loss: 0.155
+2025-10-20 12:20:57,881:INFO: - Eval metrics : accuracy: 0.862 ; loss: 0.000
+2025-10-20 12:20:58,001:INFO: Epoch 136/175
+2025-10-20 12:22:47,260:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.169
+2025-10-20 12:22:49,144:INFO: - Eval metrics : accuracy: 0.869 ; loss: 0.000
+2025-10-20 12:22:49,256:INFO: Epoch 137/175
+2025-10-20 12:24:39,247:INFO: - Train metrics: accuracy: 0.930 ; loss: 0.148
+2025-10-20 12:24:41,136:INFO: - Eval metrics : accuracy: 0.870 ; loss: 0.000
+2025-10-20 12:24:41,246:INFO: Epoch 138/175
+2025-10-20 12:26:30,121:INFO: - Train metrics: accuracy: 0.928 ; loss: 0.146
+2025-10-20 12:26:32,014:INFO: - Eval metrics : accuracy: 0.867 ; loss: 0.000
+2025-10-20 12:26:32,124:INFO: Epoch 139/175
+2025-10-20 12:28:20,897:INFO: - Train metrics: accuracy: 0.898 ; loss: 0.174
+2025-10-20 12:28:22,778:INFO: - Eval metrics : accuracy: 0.865 ; loss: 0.000
+2025-10-20 12:28:22,885:INFO: Epoch 140/175
+2025-10-20 12:30:11,638:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.158
+2025-10-20 12:30:13,517:INFO: - Eval metrics : accuracy: 0.853 ; loss: 0.000
+2025-10-20 12:30:13,626:INFO: Epoch 141/175
+2025-10-20 12:32:02,586:INFO: - Train metrics: accuracy: 0.932 ; loss: 0.153
+2025-10-20 12:32:04,432:INFO: - Eval metrics : accuracy: 0.864 ; loss: 0.000
+2025-10-20 12:32:04,537:INFO: Epoch 142/175
+2025-10-20 12:33:52,992:INFO: - Train metrics: accuracy: 0.895 ; loss: 0.178
+2025-10-20 12:33:54,873:INFO: - Eval metrics : accuracy: 0.879 ; loss: 0.000
+2025-10-20 12:33:54,981:INFO: Epoch 143/175
+2025-10-20 12:35:43,686:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.154
+2025-10-20 12:35:45,568:INFO: - Eval metrics : accuracy: 0.859 ; loss: 0.000
+2025-10-20 12:35:45,679:INFO: Epoch 144/175
+2025-10-20 12:37:34,491:INFO: - Train metrics: accuracy: 0.930 ; loss: 0.157
+2025-10-20 12:37:36,366:INFO: - Eval metrics : accuracy: 0.875 ; loss: 0.000
+2025-10-20 12:37:36,469:INFO: Epoch 145/175
+2025-10-20 12:39:25,195:INFO: - Train metrics: accuracy: 0.920 ; loss: 0.161
+2025-10-20 12:39:27,069:INFO: - Eval metrics : accuracy: 0.884 ; loss: 0.000
+2025-10-20 12:39:27,175:INFO: Epoch 146/175
+2025-10-20 12:41:15,867:INFO: - Train metrics: accuracy: 0.904 ; loss: 0.170
+2025-10-20 12:41:17,764:INFO: - Eval metrics : accuracy: 0.844 ; loss: 0.000
+2025-10-20 12:41:17,867:INFO: Epoch 147/175
+2025-10-20 12:43:06,534:INFO: - Train metrics: accuracy: 0.920 ; loss: 0.150
+2025-10-20 12:43:08,410:INFO: - Eval metrics : accuracy: 0.759 ; loss: 0.000
+2025-10-20 12:43:08,515:INFO: Epoch 148/175
+2025-10-20 12:44:57,226:INFO: - Train metrics: accuracy: 0.914 ; loss: 0.153
+2025-10-20 12:44:59,102:INFO: - Eval metrics : accuracy: 0.860 ; loss: 0.000
+2025-10-20 12:44:59,214:INFO: Epoch 149/175
+2025-10-20 12:46:48,087:INFO: - Train metrics: accuracy: 0.906 ; loss: 0.169
+2025-10-20 12:46:49,980:INFO: - Eval metrics : accuracy: 0.872 ; loss: 0.000
+2025-10-20 12:46:50,094:INFO: Epoch 150/175
+2025-10-20 12:48:38,587:INFO: - Train metrics: accuracy: 0.953 ; loss: 0.101
+2025-10-20 12:48:40,463:INFO: - Eval metrics : accuracy: 0.940 ; loss: 0.000
+2025-10-20 12:48:40,633:INFO: - Found new best accuracy
+2025-10-20 12:48:40,633:INFO: Epoch 151/175
+2025-10-20 12:50:29,613:INFO: - Train metrics: accuracy: 0.961 ; loss: 0.084
+2025-10-20 12:50:31,530:INFO: - Eval metrics : accuracy: 0.943 ; loss: 0.000
+2025-10-20 12:50:31,685:INFO: - Found new best accuracy
+2025-10-20 12:50:31,686:INFO: Epoch 152/175
+2025-10-20 12:52:20,301:INFO: - Train metrics: accuracy: 0.977 ; loss: 0.061
+2025-10-20 12:52:22,173:INFO: - Eval metrics : accuracy: 0.945 ; loss: 0.000
+2025-10-20 12:52:22,322:INFO: - Found new best accuracy
+2025-10-20 12:52:22,322:INFO: Epoch 153/175
+2025-10-20 12:54:11,131:INFO: - Train metrics: accuracy: 0.971 ; loss: 0.068
+2025-10-20 12:54:13,010:INFO: - Eval metrics : accuracy: 0.947 ; loss: 0.000
+2025-10-20 12:54:13,175:INFO: - Found new best accuracy
+2025-10-20 12:54:13,176:INFO: Epoch 154/175
+2025-10-20 12:56:06,454:INFO: - Train metrics: accuracy: 0.986 ; loss: 0.059
+2025-10-20 12:56:08,607:INFO: - Eval metrics : accuracy: 0.947 ; loss: 0.000
+2025-10-20 12:56:08,863:INFO: Epoch 155/175
+2025-10-20 12:58:08,963:INFO: - Train metrics: accuracy: 0.982 ; loss: 0.055
+2025-10-20 12:58:11,141:INFO: - Eval metrics : accuracy: 0.946 ; loss: 0.000
+2025-10-20 12:58:11,311:INFO: Epoch 156/175
+2025-10-20 13:00:11,062:INFO: - Train metrics: accuracy: 0.990 ; loss: 0.049
+2025-10-20 13:00:13,217:INFO: - Eval metrics : accuracy: 0.947 ; loss: 0.000
+2025-10-20 13:00:13,399:INFO: Epoch 157/175
+2025-10-20 13:02:13,720:INFO: - Train metrics: accuracy: 0.988 ; loss: 0.047
+2025-10-20 13:02:15,948:INFO: - Eval metrics : accuracy: 0.948 ; loss: 0.000
+2025-10-20 13:02:16,208:INFO: - Found new best accuracy
+2025-10-20 13:02:16,209:INFO: Epoch 158/175
+2025-10-20 13:04:16,719:INFO: - Train metrics: accuracy: 0.988 ; loss: 0.053
+2025-10-20 13:04:18,843:INFO: - Eval metrics : accuracy: 0.946 ; loss: 0.000
+2025-10-20 13:04:19,019:INFO: Epoch 159/175
+2025-10-20 13:06:19,392:INFO: - Train metrics: accuracy: 0.992 ; loss: 0.040
+2025-10-20 13:06:21,538:INFO: - Eval metrics : accuracy: 0.949 ; loss: 0.000
+2025-10-20 13:06:21,776:INFO: - Found new best accuracy
+2025-10-20 13:06:21,776:INFO: Epoch 160/175
+2025-10-20 13:08:20,939:INFO: - Train metrics: accuracy: 0.988 ; loss: 0.046
+2025-10-20 13:08:22,840:INFO: - Eval metrics : accuracy: 0.948 ; loss: 0.000
+2025-10-20 13:08:22,949:INFO: Epoch 161/175
+2025-10-20 13:10:15,637:INFO: - Train metrics: accuracy: 0.984 ; loss: 0.045
+2025-10-20 13:10:17,511:INFO: - Eval metrics : accuracy: 0.949 ; loss: 0.000
+2025-10-20 13:10:17,613:INFO: Epoch 162/175
+2025-10-20 13:12:08,709:INFO: - Train metrics: accuracy: 0.992 ; loss: 0.040
+2025-10-20 13:12:10,591:INFO: - Eval metrics : accuracy: 0.949 ; loss: 0.000
+2025-10-20 13:12:10,697:INFO: Epoch 163/175
+2025-10-20 13:14:01,781:INFO: - Train metrics: accuracy: 0.994 ; loss: 0.040
+2025-10-20 13:14:03,664:INFO: - Eval metrics : accuracy: 0.948 ; loss: 0.000
+2025-10-20 13:14:03,774:INFO: Epoch 164/175
+2025-10-20 13:15:54,734:INFO: - Train metrics: accuracy: 0.990 ; loss: 0.040
+2025-10-20 13:15:56,645:INFO: - Eval metrics : accuracy: 0.948 ; loss: 0.000
+2025-10-20 13:15:56,755:INFO: Epoch 165/175
+2025-10-20 13:17:49,600:INFO: - Train metrics: accuracy: 0.998 ; loss: 0.035
+2025-10-20 13:17:51,646:INFO: - Eval metrics : accuracy: 0.949 ; loss: 0.000
+2025-10-20 13:17:51,753:INFO: Epoch 166/175
+2025-10-20 13:19:44,300:INFO: - Train metrics: accuracy: 0.998 ; loss: 0.034
+2025-10-20 13:19:46,229:INFO: - Eval metrics : accuracy: 0.949 ; loss: 0.000
+2025-10-20 13:19:46,341:INFO: Epoch 167/175
+2025-10-20 13:21:37,648:INFO: - Train metrics: accuracy: 0.992 ; loss: 0.037
+2025-10-20 13:21:39,512:INFO: - Eval metrics : accuracy: 0.950 ; loss: 0.000
+2025-10-20 13:21:39,667:INFO: - Found new best accuracy
+2025-10-20 13:21:39,667:INFO: Epoch 168/175
+2025-10-20 13:23:30,275:INFO: - Train metrics: accuracy: 0.992 ; loss: 0.034
+2025-10-20 13:23:32,145:INFO: - Eval metrics : accuracy: 0.951 ; loss: 0.000
+2025-10-20 13:23:32,298:INFO: - Found new best accuracy
+2025-10-20 13:23:32,298:INFO: Epoch 169/175
+2025-10-20 13:25:23,190:INFO: - Train metrics: accuracy: 0.994 ; loss: 0.032
+2025-10-20 13:25:25,086:INFO: - Eval metrics : accuracy: 0.950 ; loss: 0.000
+2025-10-20 13:25:25,191:INFO: Epoch 170/175
+2025-10-20 13:27:15,876:INFO: - Train metrics: accuracy: 0.992 ; loss: 0.036
+2025-10-20 13:27:17,740:INFO: - Eval metrics : accuracy: 0.950 ; loss: 0.000
+2025-10-20 13:27:17,845:INFO: Epoch 171/175
+2025-10-20 13:29:08,581:INFO: - Train metrics: accuracy: 0.994 ; loss: 0.036
+2025-10-20 13:29:10,476:INFO: - Eval metrics : accuracy: 0.950 ; loss: 0.000
+2025-10-20 13:29:10,582:INFO: Epoch 172/175
+2025-10-20 13:31:01,307:INFO: - Train metrics: accuracy: 1.000 ; loss: 0.031
+2025-10-20 13:31:03,177:INFO: - Eval metrics : accuracy: 0.952 ; loss: 0.000
+2025-10-20 13:31:03,337:INFO: - Found new best accuracy
+2025-10-20 13:31:03,337:INFO: Epoch 173/175
+2025-10-20 13:32:54,495:INFO: - Train metrics: accuracy: 0.998 ; loss: 0.031
+2025-10-20 13:32:56,413:INFO: - Eval metrics : accuracy: 0.950 ; loss: 0.000
+2025-10-20 13:32:56,519:INFO: Epoch 174/175
+2025-10-20 13:34:47,015:INFO: - Train metrics: accuracy: 1.000 ; loss: 0.032
+2025-10-20 13:34:48,887:INFO: - Eval metrics : accuracy: 0.948 ; loss: 0.000
+2025-10-20 13:34:48,991:INFO: Epoch 175/175
+2025-10-20 13:36:40,512:INFO: - Train metrics: accuracy: 0.996 ; loss: 0.032
+2025-10-20 13:36:42,430:INFO: - Eval metrics : accuracy: 0.952 ; loss: 0.000
