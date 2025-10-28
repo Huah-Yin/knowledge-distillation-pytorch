@@ -14,7 +14,7 @@ import torch.optim as optim
 from torch.optim.lr_scheduler import StepLR
 from torch.autograd import Variable
 from tqdm import tqdm
-import datetime
+import datetime #记录训练起始 与 结束 时间
 import time
 import utils
 import model.net as net
