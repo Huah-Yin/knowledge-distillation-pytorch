@@ -59,7 +59,7 @@ Note: all the hyperparameters can be found and modified in 'params.json' under '
 ```
 python train.py --model_dir experiments/cnn_distill
 ```
-I7 -12700H cpu训练时间：3h 10min 9s  Nvidia RTX 3060 GPU训练时间： 6min 37s
+I7 -12700H cpu训练时间：3h 10min 9s ， Nvidia RTX 3060 GPU训练时间： 6min 37s
 
 cpu:
 ![](Images/1.png)
